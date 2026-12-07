@@ -221,7 +221,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--focus); outline
 .nav-cta:hover { background: var(--accent-strong); transform: translateY(-1px); }
 
 .hero {
-  position: relative; min-height: 100svh; display: grid; place-items: center;
+  position: relative; min-height: 80svh; display: grid; place-items: center;
   padding: 156px 0 94px; overflow: hidden;
 }
 .hero-lines {
@@ -314,7 +314,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--focus); outline
 }
 .project {
   position: relative; display: grid; grid-template-columns: minmax(0, .95fr) minmax(380px, 1fr);
-  min-height: 550px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-xl);
+  min-height: 470px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-xl);
   background: var(--surface); box-shadow: 0 14px 40px rgba(69, 47, 46, .04);
   transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
 }
@@ -345,7 +345,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--focus); outline
     box-shadow: 0 12px 28px rgba(0, 0, 0, .12);
   }
 }
-.project-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(34px, 4vw, 58px); }
+.project-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(30px, 3.5vw, 48px); }
 .project-label { color: var(--accent); font-size: .65rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .project h3 { margin: 14px 0 18px; font-family: var(--display-font); font-size: clamp(2.4rem, 3.6vw, 3.8rem); font-weight: 500; letter-spacing: -.025em; line-height: .98; }
 .project-summary { margin: 0 0 24px; color: var(--ink-soft); font-size: .94rem; line-height: 1.73; }
@@ -488,6 +488,13 @@ footer { padding-top: 28px; }
   .ticker-track { animation: none; }
 }
 
+
+.impact { border-bottom: 1px solid var(--line); padding: 28px 0; }
+.impact-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.impact-item { display:grid; gap:5px; padding: 8px 20px; border-left:1px solid var(--line-strong); }
+.impact-item strong { font-family:var(--display-font); font-size:clamp(1.45rem,2.7vw,2.5rem); font-weight:500; color:var(--accent); line-height:1.2; }
+.impact-item span { color:var(--muted); font-size:.78rem; }
+@media(max-width:760px){ .impact-grid {grid-template-columns:1fr;gap:12px;} }
 </style>
 </head>
 <body>
@@ -497,6 +504,7 @@ footer { padding-top: 28px; }
 <a aria-label="Brenda Medeiros — início" class="brand" data-i18n-aria="brandAria" href="#inicio"><span aria-hidden="true" class="brand-mark"><span class="logo-b">B</span><span class="logo-m">M</span></span><span class="brand-copy"><span class="brand-name">Brenda Medeiros</span><span class="brand-tagline" data-i18n="brandTagline">Dados · Automação · Operações</span></span></a>
 <div class="navlinks" id="navlinks">
 <a data-i18n="navProjects" href="#projetos">Projetos</a>
+<a data-i18n="navExperience" href="#experiencia">Experiência</a>
 <a data-i18n="navAbout" href="#sobre">Sobre</a>
 <a data-i18n="navContact" href="#contato">Contato</a>
 </div>
@@ -551,6 +559,27 @@ footer { padding-top: 28px; }
 </header>
 <div class="projects">
 <article class="project" data-reveal="">
+<div aria-label="Arquitetura do DataOps AI" class="project-visual" data-i18n-aria="projectNew3VisualAria">
+<div class="flow">
+<div class="flow-node"><strong data-i18n="projectNew3Node0Title">API SGS</strong><span data-i18n="projectNew3Node0Meta">ingestão · séries econômicas</span></div>
+<div class="flow-node"><strong data-i18n="projectNew3Node1Title">Python</strong><span data-i18n="projectNew3Node1Meta">contratos · validação</span></div>
+<div class="flow-node"><strong data-i18n="projectNew3Node2Title">Quarentena</strong><span data-i18n="projectNew3Node2Meta">registros inválidos · falhas</span></div>
+<div class="flow-node"><strong data-i18n="projectNew3Node3Title">Gemini · FastAPI</strong><span data-i18n="projectNew3Node3Meta">diagnóstico · disponibilização</span></div>
+</div>
+</div>
+<div class="project-copy">
+<span class="project-label" data-i18n="projectNew3Label">Data Engineering · IA aplicada</span>
+<h3>DataOps AI</h3>
+<p class="project-summary" data-i18n="projectNew3Summary">Pipeline de dados com validação por contratos, quarentena de registros inválidos e diagnóstico de falhas com Gemini.</p>
+<dl class="project-facts">
+<div><dt data-i18n="factProblem">Problema</dt><dd data-i18n="projectNew3Problem">Falhas de qualidade podem comprometer o consumo dos dados.</dd></div>
+<div><dt data-i18n="factWhatIDid">O que fiz</dt><dd data-i18n="projectNew3WhatIDid">Integrei ingestão da API SGS do Banco Central, validação em Python e diagnóstico assistido por IA.</dd></div>
+<div><dt data-i18n="factDelivery">Entrega</dt><dd data-i18n="projectNew3Delivery">Pipeline com FastAPI, Docker, Terraform e GitHub Actions.</dd></div>
+</dl>
+<div class="project-links"><a class="text-link" data-i18n="repoLink" href="https://github.com/brendapmedeiros/dataops-ai" rel="noreferrer" target="_blank">Ver repositório</a></div>
+</div>
+</article>
+<article class="project" data-reveal="">
 <div aria-label="Fluxo do pipeline de qualidade de dados" class="project-visual" data-i18n-aria="projectOneVisualAria">
 <div class="flow">
 <div class="flow-node"><strong data-i18n="projectOneFlowOneTitle">Fontes de dados</strong><span data-i18n="projectOneFlowOneMeta">CSV · banco · API</span></div>
@@ -569,6 +598,27 @@ footer { padding-top: 28px; }
 <div><dt data-i18n="factDelivery">Entrega</dt><dd data-i18n="projectOneDelivery">Fluxo modular, documentação e painel para consulta das falhas.</dd></div>
 </dl>
 <div class="project-links"><a class="text-link" data-i18n="repoLink" href="https://github.com/brendapmedeiros/monitoramento" rel="noreferrer" target="_blank">Ver repositório</a></div>
+</div>
+</article>
+<article class="project" data-reveal="">
+<div aria-label="Fluxo da automação acadêmica" class="project-visual" data-i18n-aria="projectNew4VisualAria">
+<div class="flow">
+<div class="flow-node"><strong data-i18n="projectNew4Node0Title">Canvas LMS</strong><span data-i18n="projectNew4Node0Meta">API · disciplinas · prazos</span></div>
+<div class="flow-node"><strong data-i18n="projectNew4Node1Title">Python</strong><span data-i18n="projectNew4Node1Meta">extração · organização</span></div>
+<div class="flow-node"><strong data-i18n="projectNew4Node2Title">Markdown</strong><span data-i18n="projectNew4Node2Meta">materiais · NotebookLM</span></div>
+<div class="flow-node"><strong data-i18n="projectNew4Node3Title">Google Calendar</strong><span data-i18n="projectNew4Node3Meta">exportação · eventos</span></div>
+</div>
+</div>
+<div class="project-copy">
+<span class="project-label" data-i18n="projectNew4Label">Python · Integração de APIs</span>
+<h3>Automatiza Canvas</h3>
+<p class="project-summary" data-i18n="projectNew4Summary">Desenvolvi uma automação para organizar materiais acadêmicos e centralizar prazos a partir do Canvas LMS.</p>
+<dl class="project-facts">
+<div><dt data-i18n="factProblem">Problema</dt><dd data-i18n="projectNew4Problem">Materiais e prazos distribuídos entre disciplinas dificultavam a organização.</dd></div>
+<div><dt data-i18n="factWhatIDid">O que fiz</dt><dd data-i18n="projectNew4WhatIDid">Integrei a API do Canvas com Python para extrair informações e organizar os arquivos por disciplina.</dd></div>
+<div><dt data-i18n="factDelivery">Entrega</dt><dd data-i18n="projectNew4Delivery">Materiais em Markdown para uso no NotebookLM e exportação de prazos para o Google Calendar.</dd></div>
+</dl>
+<div class="project-links"><a class="text-link" data-i18n="repoLink" href="https://github.com/brendapmedeiros/automatiza-canvas" rel="noreferrer" target="_blank">Ver repositório</a></div>
 </div>
 </article>
 <article class="project" data-reveal="">
@@ -599,6 +649,7 @@ footer { padding-top: 28px; }
 </div>
 </div>
 </section>
+<section class="section experience-section" id="experiencia"><div class="wrap experience-layout"><div class="experience-intro" data-reveal><p class="eyebrow"><span data-i18n="expEye">Experiência</span></p><h2><span data-i18n="expTitle">Dados em operações reais.</span></h2><p><span data-i18n="expIntro">Da regra de negócio à solução em produção.</span></p></div><div class="roles"><article class="role" data-reveal><div class="role-period"><span data-i18n="bloomPeriod"> 2026</span></div><div><h3><span data-i18n="bloomRole">Analista de Dados e Automação</span></h3><p class="role-company">Bloom</p><ul><li><span data-i18n="bloom0">Extração e transformação diária de dados com SQL e BigQuery para dashboards operacionais.</span></li><li><span data-i18n="bloom1">Automação de processos e segmentação de atendimentos.</span></li><li><span data-i18n="bloom2">Implantação de agente com RAG no Cloud Run.</span></li></ul></div></article><article class="role" data-reveal><div class="role-period"><span data-i18n="alterPeriod"></span></div><div><h3><span data-i18n="alterRole">Suporte técnico e de processos fiscais</span></h3><p class="role-company">Contmatic - Vela Software - Alterdata</p><ul><li><span data-i18n="alter0">Análise de inconsistências de dados e regras fiscais, incluindo ICMS e regimes especiais.</span></li></ul></div></article></div></div></section>
 <section class="section" id="sobre">
 <div class="wrap about-grid">
 <div data-reveal="">
@@ -608,10 +659,10 @@ footer { padding-top: 28px; }
 <div class="about-copy" data-reveal="">
 <p data-i18n="aboutTextOne">Minha trajetória começou em suporte técnico e processos fiscais, trabalhando com regras rígidas de negócio, grandes volumes de dados e rotinas que não podiam falhar.</p>
 <p data-i18n="aboutTextTwo">Hoje uso essa experiência para construir integrações e automações com mais contexto.</p>
-<dl class="skill-groups">
-<div class="skill-group"><dt data-i18n="skillsProjects">Uso em projetos</dt><dd>Python, Mongo DB, Great Expectations, Git e GitHub.</dd></div>
-<div class="skill-group"><dt data-i18n="skillsWork">Uso no trabalho</dt><dd>N8N, SQL, Javascript, SQLServer, APIs REST.</dd></div>
-<div class="skill-group"><dt data-i18n="skillsLearning">Em aprofundamento</dt><dd data-i18n="skillsLearningText">Orquestração, GenAI, Spark, Databricks, AI Agents.</dd></div>
+<p><span data-i18n="credentials">Embaixadora Estudantil Google Gemini e certificada em Data Analytics pelo Google.</span></p><dl class="skill-groups">
+<div class="skill-group"><dt data-i18n="skillsWork">Uso no trabalho</dt><dd>SQL, BigQuery, Google Cloud, Python, JavaScript, N8N, Looker Studio,  AI Agents, Gen AI.</dd></div>
+<div class="skill-group"><dt data-i18n="skillsProjects">Uso em projetos</dt><dd>Airflow, Great Expectations, Docker, Terraform, Git .</dd></div>
+<div class="skill-group"><dt data-i18n="skillsLearning">Em aprofundamento</dt><dd data-i18n="skillsLearningText">Spark, DBT, Databricks.</dd></div>
 </dl>
 </div>
 </div>
@@ -653,6 +704,51 @@ footer { padding-top: 28px; }
 
       const translations = {
         pt: {
+          impactOne: "Check-ins diários após automação",
+          impactTwo: "Atendimentos segmentados",
+          impactThree: "Rotinas de dados com atualização diária",
+          expEye: "Experiência",
+          expTitle: "Dados em operações reais.",
+          expIntro: "Da regra de negócio à solução em produção.",
+          bloomPeriod: "Abr – Nov 2026",
+          bloomRole: "Analista de Dados e Automação",
+          bloom0: "Extração e transformação diária de dados com SQL e BigQuery para dashboards operacionais.",
+          bloom1: "Automação de processos e segmentação de atendimentos.",
+          bloom2: "Implantação de agente com RAG no Cloud Run.",
+          alterPeriod: "",
+          alterRole: "Suporte técnico e processos fiscais",
+          alter0: "Análise de inconsistências de dados e regras fiscais, incluindo ICMS e regimes especiais.",
+          navExperience: "Experiência",
+          credentials: "Certificada em Data Analytics pelo Google e embaixadora estudantil do Google Gemini.",
+
+          projectNew3VisualAria: "Arquitetura do DataOps AI",
+          projectNew3Node0Title: "API SGS",
+          projectNew3Node0Meta: "ingestão · séries econômicas",
+          projectNew3Node1Title: "Python",
+          projectNew3Node1Meta: "contratos · validação",
+          projectNew3Node2Title: "Quarentena",
+          projectNew3Node2Meta: "registros inválidos · falhas",
+          projectNew3Node3Title: "Gemini · FastAPI",
+          projectNew3Node3Meta: "diagnóstico · disponibilização",
+          projectNew3Problem: "Falhas de qualidade podem comprometer o consumo dos dados.",
+          projectNew3WhatIDid: "Integrei ingestão da API SGS do Banco Central, validação em Python e diagnóstico assistido por IA.",
+          projectNew3Delivery: "Pipeline com FastAPI, Docker, Terraform e GitHub Actions.",
+          projectNew3Label: "Data Engineering · IA aplicada",
+          projectNew3Summary: "Pipeline de dados com validação por contratos, quarentena de registros inválidos e diagnóstico de falhas com Gemini.",
+          projectNew4VisualAria: "Fluxo da automação acadêmica",
+          projectNew4Node0Title: "Canvas LMS",
+          projectNew4Node0Meta: "API · disciplinas · prazos",
+          projectNew4Node1Title: "Python",
+          projectNew4Node1Meta: "extração · organização",
+          projectNew4Node2Title: "Markdown",
+          projectNew4Node2Meta: "materiais · NotebookLM",
+          projectNew4Node3Title: "Google Calendar",
+          projectNew4Node3Meta: "exportação · eventos",
+          projectNew4Problem: "Materiais e prazos distribuídos entre disciplinas dificultavam a organização.",
+          projectNew4WhatIDid: "Integrei a API do Canvas com Python para extrair informações e organizar os arquivos por disciplina.",
+          projectNew4Delivery: "Materiais em Markdown para uso no NotebookLM e exportação de prazos para o Google Calendar.",
+          projectNew4Label: "Python · Integração de APIs",
+          projectNew4Summary: "Desenvolvi uma automação para organizar materiais acadêmicos e centralizar prazos a partir do Canvas LMS.",
           pageTitle: "Brenda Medeiros",
           pageDescription: "Portfólio de Brenda Medeiros — engenharia de dados, automação e integrações.",
           skipLink: "Pular para o conteúdo",
@@ -714,6 +810,51 @@ footer { padding-top: 28px; }
           backToTop: "Voltar ao início"
         },
         en: {
+          impactOne: "Daily check-ins after automation",
+          impactTwo: "Segmented service interactions",
+          impactThree: "Daily data refresh workflows",
+          expEye: "Experience",
+          expTitle: "Data in real operations.",
+          expIntro: "From business rules to production solutions.",
+          bloomPeriod: "Apr – Nov 2026",
+          bloomRole: "Data & Automation Analyst",
+          bloom0: "Daily SQL and BigQuery data extraction and transformation for operational dashboards.",
+          bloom1: "Process automation and service interaction segmentation.",
+          bloom2: "Deployment of a RAG agent on Cloud Run.",
+          alterPeriod: "",
+          alterRole: "Technical support and tax processes",
+          alter0: "Analysis of data inconsistencies and tax rules, including ICMS and special tax regimes.",
+          navExperience: "Experience",
+          credentials: "Google Data Analytics certified and Google Gemini Student Ambassador.",
+
+          projectNew3VisualAria: "DataOps AI architecture",
+          projectNew3Node0Title: "API SGS",
+          projectNew3Node0Meta: "ingestion · economic time series",
+          projectNew3Node1Title: "Python",
+          projectNew3Node1Meta: "contracts · validation",
+          projectNew3Node2Title: "Quarantine",
+          projectNew3Node2Meta: "invalid records · failures",
+          projectNew3Node3Title: "Gemini · FastAPI",
+          projectNew3Node3Meta: "diagnostics · serving",
+          projectNew3Problem: "Data quality failures can compromise downstream consumption.",
+          projectNew3WhatIDid: "I integrated ingestion from the Central Bank of Brazil's SGS API, Python validation and AI-assisted diagnostics.",
+          projectNew3Delivery: "Pipeline with FastAPI, Docker, Terraform and GitHub Actions.",
+          projectNew3Label: "Data Engineering · Applied AI",
+          projectNew3Summary: "Data pipeline with contract-based validation, quarantine of invalid records and Gemini-assisted failure diagnostics.",
+          projectNew4VisualAria: "Academic automation flow",
+          projectNew4Node0Title: "Canvas LMS",
+          projectNew4Node0Meta: "API · courses · deadlines",
+          projectNew4Node1Title: "Python",
+          projectNew4Node1Meta: "extraction · organization",
+          projectNew4Node2Title: "Markdown",
+          projectNew4Node2Meta: "materials · NotebookLM",
+          projectNew4Node3Title: "Google Calendar",
+          projectNew4Node3Meta: "export · events",
+          projectNew4Problem: "Materials and deadlines scattered across courses made organization difficult.",
+          projectNew4WhatIDid: "I integrated the Canvas API with Python to extract information and organize files by course.",
+          projectNew4Delivery: "Markdown materials for NotebookLM and deadline exports for Google Calendar.",
+          projectNew4Label: "Python · API integration",
+          projectNew4Summary: "I built an automation to organize academic materials and centralize deadlines from Canvas LMS.",
           pageTitle: "Brenda Medeiros",
           pageDescription: "Brenda Medeiros portfolio — data engineering, automation, and integrations.",
           skipLink: "Skip to content",
@@ -729,7 +870,7 @@ footer { padding-top: 28px; }
           menuClose: "Close menu",
           heroEyebrow: " Hi, I'm Brenda",
           heroTitle: "I connect data, automate processes, and <span>unlock operations.</span>",
-          heroSummary: "I organize data, integrate tools, and automate tasks that take time away from your operation. <strong>My background in support and fiscal processes helps me understand <br>business rules before building the solution.</strong>",
+          heroSummary: "I organize data, integrate tools, and automate tasks that take time away from your operation. <strong>My background in support and tax processes helps me understand <br>business rules before building the solution.</strong>",
           heroButton: "View projects <svg aria-hidden=\"true\" viewbox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"></path></svg>",
           projectsEyebrow: "Selected projects",
           projectsTitle: "Projects that show how I work.",
@@ -763,7 +904,7 @@ footer { padding-top: 28px; }
           projectsNote: "More projects <strong>coming soon...</strong>",
           aboutEyebrow: "About me",
           aboutTitle: "<br>I understand data <em>before</em> it becomes tables.",
-          aboutTextOne: "My path began in technical support and fiscal processes, working with strict business rules, large data volumes, and routines that could not fail.",
+          aboutTextOne: "My path began in technical support and tax processes, working with strict business rules, large data volumes, and routines that could not fail.",
           aboutTextTwo: "Today I use that experience to build integrations and automations with more context.",
           skillsProjects: "Project use",
           skillsWork: "Work use",
